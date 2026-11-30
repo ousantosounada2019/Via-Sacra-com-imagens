@@ -1,2 +1,6 @@
-# Via-Sacra-com-imagens
-deve ter no máximo 350 caracteres Uma Via-Sacra que nos convida a contemplar, com realismo e profundidade, os sofrimentos de Nosso Senhor Jesus Cristo em Sua Paixão. Inspirada nas cenas do filme A Paixão de Cristo, busca aproximar-nos das dores e humilhações suportadas por amor a nós, recordando o preço da nossa Redenção.
+# Via-Sacra em PDF
+
+Material do apostolado Ou Santos Ou Nada para rezar e meditar
+a Paixão de Nosso Senhor Jesus Cristo.
+
+[Baixar a Via-Sacra em PDF](via-sacra.pdf)
